@@ -13,7 +13,7 @@
 * To-do:
 * -Luua github- Rain Tehtud!
 * -Juhised - Jerzy
-* -Ruudustik- Rain
+* -Ruudustik- Rain Tehtud!
 * -Numbrite ruudustikku genereerimine-Jerzy
 * -Ruudustiku printimine - Rain
 * -Numbrite sisestamine/kustutamine- Jerzy
