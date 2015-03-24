@@ -15,7 +15,7 @@
 * -Juhised - Jerzy
 * -Ruudustik- Rain Tehtud!
 * -Numbrite ruudustikku genereerimine-Jerzy
-* -Ruudustiku printimine - Rain Peaaegu valmis!
+* -Ruudustiku printimine - Rain Tehtud
 * -Numbrite sisestamine/kustutamine- Jerzy
 * -Kontroll- Rain
 * -Win state-Jerzy
